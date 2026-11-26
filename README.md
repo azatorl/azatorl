@@ -17,7 +17,7 @@ My interests include robotics, autonomous mobile robots, embedded systems, compu
 | Project | Focus |
 | --- | --- |
 | ROS 2 Autonomous Mobile Robot | LiDAR integration, ROS 2 communication, RViz visualization |
-| SCARA Robot | Robotic manipulation and kinematics |
+| [Five-Bar Parallel Robot](https://github.com/azatorl/SCARA-Robot) | MATLAB control interface, inverse kinematics and calibrated Arduino servo control |
 | When Wheels Lie | Wheel slip and vehicle motion measurement (graduation project) |
 
 I am currently developing my mobile robotics skills, with a focus on URDF, SLAM and navigation.
