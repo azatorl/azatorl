@@ -25,4 +25,5 @@ I am currently developing my mobile robotics skills, with a focus on URDF, SLAM 
 
 I am interested in internship and early-career opportunities in robotics, automation, embedded systems and research & development.
 
+- LinkedIn: [azatorl](https://www.linkedin.com/in/azatorl)
 - GitHub: [azatorl](https://github.com/azatorl)
