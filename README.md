@@ -18,6 +18,7 @@ My interests include robotics, autonomous mobile robots, embedded systems, compu
 | --- | --- |
 | [Capstan Drive PID Position Control](https://github.com/azatorl/PID-Capstan-Position-Control) | 3D-printed capstan drive, PIC16F877A firmware, system identification and real-time P/PI/PID tuning |
 | [Five-Bar Parallel Robot](https://github.com/azatorl/Five-Bar-Parallel-Robot) | MATLAB control interface, inverse kinematics and calibrated Arduino servo control |
+| [Smart Posture Analysis](https://github.com/azatorl/Smart-Posture-Analysis) | 8-channel pressure sensing on ESP32, MediaPipe pose estimation and sensor fusion with a PyQt5 dashboard (team project) |
 
 I am currently developing my mobile robotics skills, with a focus on URDF, SLAM and navigation.
 
